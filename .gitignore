@@ -6,3 +6,6 @@ __pycache__/
 .env
 data/raw/*
 data/processed/*
+
+# Original MEPS documentation
+documentation/*.pdf
